@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-06T11:22:27.628Z",
+  "generated": "2026-12-07T11:22:25.874Z",
   "trending": [
     {
-      "topic": "Anthropic's six-week training delay",
-      "note": "Anthropic is pausing training for its next model to trial safety checks for recursive self-improvement.",
+      "topic": "AI-driven encryption vulnerabilities and pauses",
+      "note": "Agencies warn AI threatens encryption protocols, causing Anthropic to pause training for critical safety trials.",
       "channels": [
-        "Matthew Berman",
+        "AI For Humans",
         "Paul J Lipsky",
-        "Better Stack"
+        "Kai"
       ]
     },
     {
-      "topic": "Obsidian-linked agentic memory systems",
-      "note": "Developers are linking Claude Code to Obsidian vaults for persistent, private agent knowledge management.",
+      "topic": "Claude Code and Obsidian integration",
+      "note": "Creators are linking Claude Code to Obsidian vaults to build local, private, and persistent agent knowledge bases.",
       "channels": [
         "Agrici Daniel",
         "jaredrhod"
@@ -26,23 +26,23 @@
       "avatar": "https://yt3.googleusercontent.com/1X83USLZjNCWy21jOEP9rhsLujx6airwI-ANVsBhWMoErFuUkbx6-tDBjM-OAaIwxDv8MoUlHUk=s88-c-k-c0x00ffffff-no-rj",
       "watched": 47,
       "latest": {
-        "id": "nWHyXioJVzQ",
-        "title": "AI News: One of the Wildest Weeks of the Year",
-        "published": "2026-12-05T18:34:43+00:00",
-        "views": 80967,
-        "topic": "News & Talk",
+        "id": "9HhUKEDurlc",
+        "title": "Groktimus Tried to Buy a $90 Expansion While Playing Diablo",
+        "published": "2026-12-06T17:44:08+00:00",
+        "views": 14118,
+        "topic": "Models",
         "topicIsBeat": false,
         "bullets": [
-          "Amazon Airgo is a trillion-parameter open-source model with a 74% score on the DeepSuite coding benchmark",
-          "Quen 4 35B features a 1-million-token context window and optimized efficiency for long-horizon agentic tasks",
-          "Anthropic delayed pre-training of its next frontier model by six weeks to prioritize alignment and security"
+          "Tesla's Groktimus AI played Diablo IV for three hours using only visual screen data and peripheral inputs",
+          "The system navigated a locked game area and attempted to purchase a $90 expansion through a Steam prompt",
+          "Developers claim the AI uses the same end-to-end technology powering Tesla's Optimus and FSD software"
         ]
       },
       "prev": {
-        "id": "7qbCM2pCfy0",
-        "title": "This AI Tried to Say the Letter A 100 Times",
-        "published": "2026-12-04T17:51:15+00:00",
-        "views": 10663
+        "id": "nWHyXioJVzQ",
+        "title": "AI News: One of the Wildest Weeks of the Year",
+        "published": "2026-12-05T18:34:43+00:00",
+        "views": 108516
       },
       "daysSince": 0,
       "medianGap": 0.4,
@@ -55,55 +55,22 @@
       "avatar": "https://yt3.googleusercontent.com/rjiskq1h4EjTgsqvP_BOsnpwCdHUHKvSo00RmUraoWqDuHQN6RAUMdo1ircHs0ZcKQrrWNvukEs=s88-c-k-c0x00ffffff-no-rj",
       "watched": 17,
       "latest": {
+        "id": "-JvzhXYqjaY",
+        "title": "GPUs Were Made for Video Games. Why Does AI Need Them?",
+        "published": "2026-12-06T17:47:21+00:00",
+        "views": 3037,
+        "topic": "AI Coding",
+        "topicIsBeat": false,
+        "bullets": null
+      },
+      "prev": {
         "id": "M7DZS0WnrGA",
         "title": "SpaceX Engineer Explains: The New Rules of Building With AI",
         "published": "2026-12-05T14:10:40+00:00",
-        "views": 162376,
-        "topic": "Claude",
-        "topicIsBeat": true,
-        "bullets": [
-          "AI engineers now spend 70% of tokens on verification to ensure code quality and reliability",
-          "SpaceX teams use separate agent graders and automated feature maps to ship 11,000 monthly code changes",
-          "Every manual AI correction must be converted into a deterministic test to eliminate human code review"
-        ]
-      },
-      "prev": {
-        "id": "IexHFMKgfKE",
-        "title": "Scared to Let AI Make Decisions? Watch This.",
-        "published": "2026-12-04T20:26:15+00:00",
-        "views": 2948
+        "views": 341394
       },
       "daysSince": 0,
-      "medianGap": 0.3,
-      "cadence": "Daily",
-      "span": 15
-    },
-    {
-      "name": "NetworkChuck",
-      "channelId": "UC9x0AN7BWHpCDHSm9NiJFJQ",
-      "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_k01-_GpvVZW8w4ULtaQaa55ls8aMf2a5dXhIe56pjMvG0=s88-c-k-c0x00ffffff-no-rj",
-      "watched": 11,
-      "latest": {
-        "id": "lOqIh3iZy6U",
-        "title": "Docker made a VM?? (Docker Sandboxes)",
-        "published": "2026-12-05T23:16:09+00:00",
-        "views": 162534,
-        "topic": "Automation",
-        "topicIsBeat": true,
-        "bullets": [
-          "Docker Sandboxes provide isolated micro VMs that boot in under three seconds to run AI agents like Claude Code",
-          "Each sandbox contains its own kernel and Docker engine to prevent agents from accessing the host machine",
-          "The tool runs on Mac, Ubuntu, or Windows and uses directory sharing as the only boundary for file access"
-        ]
-      },
-      "prev": {
-        "id": "kCZQqDtu0J0",
-        "title": "I Deepfaked Myself in 20 Minutes",
-        "published": "2026-12-05T14:30:28+00:00",
-        "views": 25038
-      },
-      "daysSince": 0,
-      "medianGap": 0.8,
+      "medianGap": 0.5,
       "cadence": "Daily",
       "span": 15
     },
@@ -113,48 +80,23 @@
       "avatar": "https://yt3.googleusercontent.com/k37xjRLbSp0Fw6Cy8BVpa6hQiU22eEfr_e5RdFQrM8R5BlyZm_3zNQAMhUjAWhmjXnVfCrhWxQ=s88-c-k-c0x00ffffff-no-rj",
       "watched": 6,
       "latest": {
-        "id": "nROJjb_P_eo",
-        "title": "🔴 AI新聞直播｜24小時 世界AI新聞台：過去24小時重點消息，每小時更新輪播｜廣東話",
-        "published": "2026-12-06T06:36:32+00:00",
-        "views": 339,
+        "id": "fU-bmnE3Do8",
+        "title": "公司文件唔想放上雲？Lenovo Yoga Pro 9n 斷網核對報銷實測｜買機送 OpenClaw 網上課程｜文恩澄｜廣東話",
+        "published": "2026-12-07T07:28:26+00:00",
+        "views": 920,
         "topic": "Models",
         "topicIsBeat": true,
         "bullets": null
       },
       "prev": {
-        "id": "MGG__VT-NpI",
-        "title": "2026年12月6日｜24小時世界AI新聞台-重溫｜MiniMax M4、Pillowfort、Molmo 3、Bito漏洞",
-        "published": "2026-12-06T00:00:37+00:00",
-        "views": 276
+        "id": "-F6C38qxAwM",
+        "title": "🔴 AI新聞直播｜24小時 世界AI新聞台：過去24小時重點消息，每小時更新輪播｜廣東話",
+        "published": "2026-12-07T03:24:33+00:00",
+        "views": 109
       },
       "daysSince": 0,
-      "medianGap": 0.9,
+      "medianGap": 1,
       "cadence": "Daily",
-      "span": 15
-    },
-    {
-      "name": "Nick Saraev",
-      "channelId": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
-      "avatar": "https://yt3.googleusercontent.com/molHXVKVHeiHHsYtXrxCZNrwfKitFmAoXZ03CNngHmQSRiW9DAjiOYBxQTYiGuXbnLSQnoRa=s88-c-k-c0x00ffffff-no-rj",
-      "watched": 3,
-      "latest": {
-        "id": "5C_l4yBFeq8",
-        "title": "AI Video Editing 1 Hour Course (+ how to make money with it)",
-        "published": "2026-12-05T15:12:40+00:00",
-        "views": 58799,
-        "topic": "AI Coding",
-        "topicIsBeat": false,
-        "bullets": null
-      },
-      "prev": {
-        "id": "YGg5bBlA5bE",
-        "title": "17 Github Repos That Feel Illegal to Know in 2027",
-        "published": "2026-11-29T19:37:38+00:00",
-        "views": 112457
-      },
-      "daysSince": 0,
-      "medianGap": 1.5,
-      "cadence": "Every 2-3 days",
       "span": 15
     },
     {
@@ -163,22 +105,26 @@
       "avatar": "https://yt3.googleusercontent.com/DNqB1hIwioWT2PYkLGHuFtnfUnx11uE-35XmQqOXJBwyy7sZuBUiTQRySnHoCGP9Wj-0GNGaOQ=s88-c-k-c0x00ffffff-no-rj",
       "watched": 3,
       "latest": {
+        "id": "Gnik3EDweWs",
+        "title": "Turn Any Instagram into a Website with Codex",
+        "published": "2026-12-06T20:20:01+00:00",
+        "views": 1439,
+        "topic": "AI Coding",
+        "topicIsBeat": false,
+        "bullets": [
+          "Codex converts Instagram posts into a branded website featuring automated tool lists and search functionality",
+          "Integrating an Appify account allows the platform to extract viral tool recommendations from previous posts",
+          "Daily automation tasks ensure new Instagram publications update the site content without manual input"
+        ]
+      },
+      "prev": {
         "id": "cwUZ5OxP_lY",
         "title": "How to Use Claude AI in 8 Hours (One Project Guide)",
         "published": "2026-12-05T20:50:30+00:00",
-        "views": 2395,
-        "topic": "Claude",
-        "topicIsBeat": false,
-        "bullets": null
-      },
-      "prev": {
-        "id": "8EKnp02E-LU",
-        "title": "3 Claude Skills Nobody Uses",
-        "published": "2026-12-05T16:20:16+00:00",
-        "views": 2355
+        "views": 5806
       },
       "daysSince": 0,
-      "medianGap": 0.4,
+      "medianGap": 0.5,
       "cadence": "Daily",
       "span": 15
     },
@@ -188,23 +134,48 @@
       "avatar": "https://yt3.googleusercontent.com/5wiiTxMamM0NnCmGOt0iJ6eoVRmFLNIGF-BEiTZ_AVqaS02YIxAsB-2XY6xwLCUWQfoENG1MHKo=s88-c-k-c0x00ffffff-no-rj",
       "watched": 3,
       "latest": {
-        "id": "spxFUe6mCTw",
-        "title": "The Voice AI Tech Stack Explained",
-        "published": "2026-12-05T21:00:14+00:00",
-        "views": 706,
-        "topic": "Agents",
-        "topicIsBeat": true,
+        "id": "4YY7JWKwFzc",
+        "title": "Applying to jobs, save this video",
+        "published": "2026-12-06T23:59:09+00:00",
+        "views": 3304,
+        "topic": "AI Coding",
+        "topicIsBeat": false,
         "bullets": null
       },
       "prev": {
-        "id": "-cYYlhQEg8Q",
-        "title": "3 Ways to Build Voice Agents",
-        "published": "2026-12-05T18:00:36+00:00",
-        "views": 1301
+        "id": "ZlUt8FD-G9I",
+        "title": "Upgrade your Voice Agents with Decision Models",
+        "published": "2026-12-06T15:00:08+00:00",
+        "views": 960
       },
       "daysSince": 0,
-      "medianGap": 0.6,
+      "medianGap": 0.4,
       "cadence": "Daily",
+      "span": 15
+    },
+    {
+      "name": "Thinkverse AI",
+      "channelId": "UCOPF9JjEbqjGdD2cqSht1pw",
+      "avatar": "https://yt3.googleusercontent.com/CuRoZ_vLQjHh5aBM8F_x0s8DzDZ_NqJrurYOl4GEqVrOKReu7nr-kDzAPNhWeFsc2xNHgKdqoQ=s88-c-k-c0x00ffffff-no-rj",
+      "watched": 2,
+      "latest": {
+        "id": "nEKqsO_uK_A",
+        "title": "I Just Used Claude to Make $50k With 1 Video",
+        "published": "2026-12-06T11:56:43+00:00",
+        "views": 10348,
+        "topic": "Claude",
+        "topicIsBeat": false,
+        "bullets": null
+      },
+      "prev": {
+        "id": "KlN2_10Cjn8",
+        "title": "Claude Just Made Small YouTube Channels Unstoppable",
+        "published": "2026-12-04T12:19:55+00:00",
+        "views": 19572
+      },
+      "daysSince": 0,
+      "medianGap": 2,
+      "cadence": "Every 2-3 days",
       "span": 15
     },
     {
@@ -213,26 +184,26 @@
       "avatar": "https://yt3.googleusercontent.com/Tg3J3l38zTlpSMmFXlEvOThBPyiRo1ipdxRs33bwaihXHrGHFD9tCPiUKR9IZFTh1i323DN5=s88-c-k-c0x00ffffff-no-rj",
       "watched": 3,
       "latest": {
-        "id": "ORukG1l6_hc",
-        "title": "How To Make Your First YouTube Video With Claude AI In 2027",
-        "published": "2026-12-06T00:00:30+00:00",
-        "views": 5748,
+        "id": "b9wVtBypzec",
+        "title": "11 High-Paying Online Jobs For People Over 60 (Always Hiring)",
+        "published": "2026-12-06T22:00:27+00:00",
+        "views": 15879,
         "topic": "Claude",
-        "topicIsBeat": false,
+        "topicIsBeat": true,
         "bullets": [
-          "YouTube partner program requirements include 8,000 qualified watch hours and 1,000 subscribers",
-          "The ICON method identifies viral topics using a five-to-one view-to-subscriber ratio on small channels",
-          "Claude AI plugins analyze niche profitability and generate mission statements in an I help X do Y format"
+          "Data shows workers aged 55 to 64 maintain job tenure of 9.6 years compared to 2.7 years for younger hires",
+          "Remote healthcare fraud and utilization nurse roles offer annual salaries ranging from $60,000 to $107,000",
+          "Poison control specialist positions pay up to $125,000 for those with nursing or pharmacy credentials"
         ]
       },
       "prev": {
-        "id": "o24Mqd1kjKU",
-        "title": "27 Genius Ways To Use Claude AI To Change Your Life In 2027",
-        "published": "2026-12-05T00:00:36+00:00",
-        "views": 21763
+        "id": "ORukG1l6_hc",
+        "title": "How To Make Your First YouTube Video With Claude AI In 2027",
+        "published": "2026-12-06T00:00:30+00:00",
+        "views": 11450
       },
       "daysSince": 0,
-      "medianGap": 1,
+      "medianGap": 0.9,
       "cadence": "Daily",
       "span": 15
     },
@@ -242,48 +213,23 @@
       "avatar": "https://yt3.googleusercontent.com/UKXg15_RbE6H9WkIXbLu3MSOCKTUdyc9aOnsbkm5j2MtGqKVyghp3HvgEfTRR1I6kgnZaBl3vw=s88-c-k-c0x00ffffff-no-rj",
       "watched": 3,
       "latest": {
-        "id": "_klWwFJr8VE",
-        "title": "Comment \"TOOL\" for the link",
-        "published": "2026-12-05T16:15:35+00:00",
-        "views": 1776,
+        "id": "VqJ88kX8xhk",
+        "title": "Comment \"SKILL\" for the link",
+        "published": "2026-12-06T15:50:30+00:00",
+        "views": 799,
         "topic": "AI Coding",
         "topicIsBeat": true,
         "bullets": null
       },
       "prev": {
-        "id": "i8wotNvtAcM",
-        "title": "Comment \"EDIT\" for the link",
-        "published": "2026-12-04T16:01:20+00:00",
-        "views": 653
+        "id": "_klWwFJr8VE",
+        "title": "Comment \"TOOL\" for the link",
+        "published": "2026-12-05T16:15:35+00:00",
+        "views": 3478
       },
       "daysSince": 0,
-      "medianGap": 2,
+      "medianGap": 1.6,
       "cadence": "Every 2-3 days",
-      "span": 15
-    },
-    {
-      "name": "Sandeep Swadia",
-      "channelId": "UC4ZVkG3RQPzvZk7alIVjcCg",
-      "avatar": "https://yt3.googleusercontent.com/19hSCDv_2iJYJXkBXBd9CkRu140NGtaY94zPJk6J7QsklFT5RulThOg3wo3NqEjXnSoS0PQmGw=s88-c-k-c0x00ffffff-no-rj",
-      "watched": 2,
-      "latest": {
-        "id": "dreybNAv484",
-        "title": "Watch this to set your goals in 2027",
-        "published": "2026-12-05T12:15:00+00:00",
-        "views": 6977,
-        "topic": "AI Business",
-        "topicIsBeat": true,
-        "bullets": null
-      },
-      "prev": {
-        "id": "L5p9HWGp7_k",
-        "title": "Remember this when everything feels like it’s falling apart",
-        "published": "2026-12-03T13:36:26+00:00",
-        "views": 13953
-      },
-      "daysSince": 0,
-      "medianGap": 1.1,
-      "cadence": "Daily",
       "span": 15
     },
     {
@@ -292,23 +238,23 @@
       "avatar": "https://yt3.googleusercontent.com/-vuz7Rfgf8DOO3aGiTNUC0uGgC1a1UjTKux2Nt5i8JklkaztQeKR2hmTzIKzMgQZDa_P1sL6=s88-c-k-c0x00ffffff-no-rj",
       "watched": 2,
       "latest": {
-        "id": "aTzQHmyQWI0",
-        "title": "We Just Got Looped Qwen 3.8 Flash Next!",
-        "published": "2026-12-05T15:30:34+00:00",
-        "views": 22529,
-        "topic": "Models",
+        "id": "wrSRYBGGgaU",
+        "title": "Anthropic Didn't Just Break Encryption. It Broke Something Worse.",
+        "published": "2026-12-06T15:30:01+00:00",
+        "views": 74430,
+        "topic": "Claude",
         "topicIsBeat": false,
         "bullets": [
-          "A 268MB modification uses recurrent depth to run layers twice, reducing thinking tokens by 34 percent",
-          "Looping improves coding scores by 8 percent because shorter answers avoid hitting model token ceilings",
-          "Generation speed drops by 30 percent, meaning time saved is similar to adjusting built-in effort settings"
+          "Frontier AI labs discovered weaknesses in the P256 elliptic curve used for internet-wide authentication",
+          "Security agencies and tech companies are fast-tracking the shift to post-quantum signatures by 2027",
+          "Evidence suggests a new classical attack reduces the security of P256 from 128 bits to roughly 85 bits"
         ]
       },
       "prev": {
-        "id": "is-EGZyc8qM",
-        "title": "What it Costs to Run ChatGPT Intelligent UI Locally?",
-        "published": "2026-12-05T10:30:19+00:00",
-        "views": 20501
+        "id": "aTzQHmyQWI0",
+        "title": "We Just Got Looped Qwen 3.8 Flash Next!",
+        "published": "2026-12-05T15:30:34+00:00",
+        "views": 26582
       },
       "daysSince": 0,
       "medianGap": 1,
@@ -321,52 +267,27 @@
       "avatar": "https://yt3.googleusercontent.com/CoQXQKlzRpBxtXwiSWvu_ho0VZTo6k4u50fwVd65ni_o6padwctoRxJvAExmTLVesmSKinPm2g=s88-c-k-c0x00ffffff-no-rj",
       "watched": 3,
       "latest": {
-        "id": "ydzU2Wxr7bQ",
-        "title": "Dario is at it again...",
-        "published": "2026-12-06T07:00:32+00:00",
-        "views": 4457,
-        "topic": "Models",
-        "topicIsBeat": true,
+        "id": "uL3MtxMhZDE",
+        "title": "Claude Just Helped Find a Possible Dwarf Planet #claude #astronomy #ai",
+        "published": "2026-12-07T08:00:10+00:00",
+        "views": 1031,
+        "topic": "Claude",
+        "topicIsBeat": false,
         "bullets": [
-          "Anthropic delayed training its next model by six weeks and proposes a legal 60-day pause on self-improvement",
-          "The lab moved over 100 staff to safety teams and identified 18,000 internal security issues using AI",
-          "Skeptics note that Anthropic released Claude 3.5 Opus just ten days after its previous call for a slowdown"
+          "Researchers used Claude to find 2017 HT-119, a potential dwarf planet located in a dense area of the Milky Way",
+          "The discovery involved testing 50 billion orbits against archival images to track the object across 12 years",
+          "Official designation 2017 HT-119 marks what is likely the 50th largest known object in our solar system"
         ]
       },
       "prev": {
-        "id": "JjWi7-VkFl0",
-        "title": "Why SpaceX Wants a Million AI Datacenters in Orbit",
-        "published": "2026-12-06T06:00:15+00:00",
-        "views": 4046
+        "id": "FbnJ549PtT0",
+        "title": "OpenAI and Anthropic Found Weaknesses in Web Crypto #chrome #cryptography #cybersecurity",
+        "published": "2026-12-07T01:30:22+00:00",
+        "views": 11011
       },
       "daysSince": 0,
       "medianGap": 0.1,
       "cadence": "Daily",
-      "span": 15
-    },
-    {
-      "name": "AI Search",
-      "channelId": "UCIgnGlGkVRhd4qNFcEwLL4A",
-      "avatar": "https://yt3.googleusercontent.com/GV5UTW2IlP29PhsLKm65ue4LZYXxMyPV5YQdfE6GVgv9KH1_y_8kCirPGfpVn9yTJuNBvVHktEE=s88-c-k-c0x00ffffff-no-rj",
-      "watched": 2,
-      "latest": {
-        "id": "QuMcMALeG8I",
-        "title": "Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS",
-        "published": "2026-12-06T03:32:10+00:00",
-        "views": 93518,
-        "topic": "Models",
-        "topicIsBeat": false,
-        "bullets": null
-      },
-      "prev": {
-        "id": "aeN8TrR-kdw",
-        "title": "New AI breakthrough changes everything (Plato’s Key)",
-        "published": "2026-12-02T03:16:36+00:00",
-        "views": 292976
-      },
-      "daysSince": 0,
-      "medianGap": 3,
-      "cadence": "Every 2-3 days",
       "span": 15
     },
     {
@@ -375,19 +296,19 @@
       "avatar": "https://yt3.googleusercontent.com/ZSLf5xrM_VEcshgKYQ-UA8sWOpK1YB1R99_Rdqoln7fVcFW_HfyFCRI1R175YS0M1WGUbmmYvs8=s88-c-k-c0x00ffffff-no-rj",
       "watched": 2,
       "latest": {
-        "id": "J2__mDyrqs8",
-        "title": "How to hack the world (theoretically) #cybersecurity #math #computerscience",
-        "published": "2026-12-05T15:00:37+00:00",
-        "views": 12211,
+        "id": "lPizO6OsJv0",
+        "title": "Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.",
+        "published": "2026-12-06T17:00:03+00:00",
+        "views": 26909,
         "topic": "AI Coding",
         "topicIsBeat": true,
         "bullets": null
       },
       "prev": {
-        "id": "D5Ozt3W4CI0",
-        "title": "If You're Scared AI Will End Humanity, Watch This",
-        "published": "2026-12-04T15:00:37+00:00",
-        "views": 33332
+        "id": "J2__mDyrqs8",
+        "title": "How to hack the world (theoretically) #cybersecurity #math #computerscience",
+        "published": "2026-12-05T15:00:37+00:00",
+        "views": 18692
       },
       "daysSince": 0,
       "medianGap": 1,
@@ -400,23 +321,131 @@
       "avatar": "https://yt3.googleusercontent.com/ajVemEB89DAOemsbfuMY6ZOWXJAACx3cbty9z21jeqRKODaVkDBSRun1b1xfQJljEsziOWS_Mg=s88-c-k-c0x00ffffff-no-rj",
       "watched": 2,
       "latest": {
-        "id": "ijF-QqQzsZM",
-        "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 2",
-        "published": "2026-12-06T03:09:11+00:00",
-        "views": 0,
-        "topic": "Agents",
+        "id": "_uyN-ie7L9g",
+        "title": "Machine Trust — CJ Avilla, Anthropic",
+        "published": "2026-12-06T20:00:30+00:00",
+        "views": 8963,
+        "topic": "Claude",
+        "topicIsBeat": false,
+        "bullets": [
+          "The presentation defines machine trust as the willingness to be vulnerable when code is no longer deterministic",
+          "Claude's managed agents utilize Model Context Protocol tunnels to run tools while keeping code on-premises",
+          "A reference implementation combines NVIDIA Open Shell with cloud agents to enforce agent security policies"
+        ]
+      },
+      "prev": {
+        "id": "u-Gy1PQ4dYw",
+        "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
+        "published": "2026-12-06T14:00:30+00:00",
+        "views": 26641
+      },
+      "daysSince": 0,
+      "medianGap": 0.2,
+      "cadence": "Daily",
+      "span": 15
+    },
+    {
+      "name": "NetworkChuck",
+      "channelId": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+      "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_k01-_GpvVZW8w4ULtaQaa55ls8aMf2a5dXhIe56pjMvG0=s88-c-k-c0x00ffffff-no-rj",
+      "watched": 11,
+      "latest": {
+        "id": "lOqIh3iZy6U",
+        "title": "Docker made a VM?? (Docker Sandboxes)",
+        "published": "2026-12-05T23:16:09+00:00",
+        "views": 309173,
+        "topic": "Automation",
+        "topicIsBeat": true,
+        "bullets": [
+          "Docker Sandboxes provide isolated micro VMs that boot in under three seconds to run AI agents like Claude Code",
+          "Each sandbox contains its own kernel and Docker engine to prevent agents from accessing the host machine",
+          "The tool runs on Mac, Ubuntu, or Windows and uses directory sharing as the only boundary for file access"
+        ]
+      },
+      "prev": {
+        "id": "kCZQqDtu0J0",
+        "title": "I Deepfaked Myself in 20 Minutes",
+        "published": "2026-12-05T14:30:28+00:00",
+        "views": 28838
+      },
+      "daysSince": 1,
+      "medianGap": 0.8,
+      "cadence": "Daily",
+      "span": 15
+    },
+    {
+      "name": "Nick Saraev",
+      "channelId": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "avatar": "https://yt3.googleusercontent.com/molHXVKVHeiHHsYtXrxCZNrwfKitFmAoXZ03CNngHmQSRiW9DAjiOYBxQTYiGuXbnLSQnoRa=s88-c-k-c0x00ffffff-no-rj",
+      "watched": 3,
+      "latest": {
+        "id": "5C_l4yBFeq8",
+        "title": "AI Video Editing 1 Hour Course (+ how to make money with it)",
+        "published": "2026-12-05T15:12:40+00:00",
+        "views": 96051,
+        "topic": "AI Coding",
+        "topicIsBeat": false,
+        "bullets": null
+      },
+      "prev": {
+        "id": "YGg5bBlA5bE",
+        "title": "17 Github Repos That Feel Illegal to Know in 2027",
+        "published": "2026-11-29T19:37:38+00:00",
+        "views": 115869
+      },
+      "daysSince": 1,
+      "medianGap": 1.5,
+      "cadence": "Every 2-3 days",
+      "span": 15
+    },
+    {
+      "name": "Sandeep Swadia",
+      "channelId": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "avatar": "https://yt3.googleusercontent.com/19hSCDv_2iJYJXkBXBd9CkRu140NGtaY94zPJk6J7QsklFT5RulThOg3wo3NqEjXnSoS0PQmGw=s88-c-k-c0x00ffffff-no-rj",
+      "watched": 2,
+      "latest": {
+        "id": "dreybNAv484",
+        "title": "Watch this to set your goals in 2027",
+        "published": "2026-12-05T12:15:00+00:00",
+        "views": 9028,
+        "topic": "AI Business",
         "topicIsBeat": true,
         "bullets": null
       },
       "prev": {
-        "id": "foA3Iio0Uzs",
-        "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 1",
-        "published": "2026-12-05T21:06:21+00:00",
-        "views": 0
+        "id": "L5p9HWGp7_k",
+        "title": "Remember this when everything feels like it’s falling apart",
+        "published": "2026-12-03T13:36:26+00:00",
+        "views": 15203
       },
-      "daysSince": 0,
-      "medianGap": 0.3,
+      "daysSince": 1,
+      "medianGap": 1.1,
       "cadence": "Daily",
+      "span": 15
+    },
+    {
+      "name": "AI Search",
+      "channelId": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "avatar": "https://yt3.googleusercontent.com/GV5UTW2IlP29PhsLKm65ue4LZYXxMyPV5YQdfE6GVgv9KH1_y_8kCirPGfpVn9yTJuNBvVHktEE=s88-c-k-c0x00ffffff-no-rj",
+      "watched": 2,
+      "latest": {
+        "id": "QuMcMALeG8I",
+        "title": "Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS",
+        "published": "2026-12-06T03:32:10+00:00",
+        "views": 200064,
+        "topic": "Models",
+        "topicIsBeat": false,
+        "bullets": null
+      },
+      "prev": {
+        "id": "aeN8TrR-kdw",
+        "title": "New AI breakthrough changes everything (Plato’s Key)",
+        "published": "2026-12-02T03:16:36+00:00",
+        "views": 295845
+      },
+      "daysSince": 1,
+      "medianGap": 3,
+      "cadence": "Every 2-3 days",
       "span": 15
     },
     {
@@ -428,7 +457,7 @@
         "id": "nOk4XbwZvwE",
         "title": "This Is the BEST Feature in Your Gemini Plan",
         "published": "2026-12-04T23:00:07+00:00",
-        "views": 135243,
+        "views": 189638,
         "topic": "Models",
         "topicIsBeat": false,
         "bullets": null
@@ -437,9 +466,9 @@
         "id": "ekzc-mCrtdQ",
         "title": "Claude Apps Lock You In. Here's the Way Out",
         "published": "2026-11-29T00:00:12+00:00",
-        "views": 9775
+        "views": 9912
       },
-      "daysSince": 1,
+      "daysSince": 2,
       "medianGap": 4.1,
       "cadence": "~2x per week",
       "span": 15
@@ -453,7 +482,7 @@
         "id": "H5YzNSF2j0U",
         "title": "The Secret Workflow That Makes Claude a 3D Genius",
         "published": "2026-12-04T18:27:38+00:00",
-        "views": 90165,
+        "views": 105475,
         "topic": "Claude",
         "topicIsBeat": false,
         "bullets": null
@@ -462,9 +491,9 @@
         "id": "rS8NQr95Ddo",
         "title": "The NEW Claude OS Is Disgustingly Good (Here's How To Build It)",
         "published": "2026-12-03T18:26:46+00:00",
-        "views": 46592
+        "views": 50086
       },
-      "daysSince": 1,
+      "daysSince": 2,
       "medianGap": 0.8,
       "cadence": "Daily",
       "span": 15
@@ -478,7 +507,7 @@
         "id": "fLcLeMZ1g10",
         "title": "Qwen 4 35B vs Claude Opus: Free Local AI Tested",
         "published": "2026-12-04T21:27:39+00:00",
-        "views": 64747,
+        "views": 84975,
         "topic": "Claude",
         "topicIsBeat": false,
         "bullets": [
@@ -491,9 +520,9 @@
         "id": "jD8JCGiNf5E",
         "title": "AI Broke Encryption? Fix Your Homelab Before Q-Day",
         "published": "2026-12-03T11:35:17+00:00",
-        "views": 5081
+        "views": 5199
       },
-      "daysSince": 1,
+      "daysSince": 2,
       "medianGap": 3.1,
       "cadence": "~2x per week",
       "span": 15
@@ -507,7 +536,7 @@
         "id": "XLQqi-a0j0c",
         "title": "Stop paying hundreds of dollars for AI API keys #shorts",
         "published": "2026-12-05T02:00:27+00:00",
-        "views": 3751,
+        "views": 5364,
         "topic": "Claude",
         "topicIsBeat": true,
         "bullets": null
@@ -516,9 +545,9 @@
         "id": "at053oNEsgc",
         "title": "The NEW Claude Apps is Unreal for Custom Software (Master it in 13 mins)",
         "published": "2026-12-04T07:56:31+00:00",
-        "views": 82422
+        "views": 92134
       },
-      "daysSince": 1,
+      "daysSince": 2,
       "medianGap": 1,
       "cadence": "Daily",
       "span": 15
@@ -532,7 +561,7 @@
         "id": "PI9w5yc3oxc",
         "title": "Anthropic's NEW Rules for Prompting Claude in 2027",
         "published": "2026-12-04T18:30:36+00:00",
-        "views": 17677,
+        "views": 22149,
         "topic": "Claude",
         "topicIsBeat": false,
         "bullets": null
@@ -541,9 +570,9 @@
         "id": "KPaI1IpyZOk",
         "title": "AI Just Changed Cybersecurity Forever (Here's How To Protect Yourself)",
         "published": "2026-12-02T16:00:34+00:00",
-        "views": 5465
+        "views": 5642
       },
-      "daysSince": 1,
+      "daysSince": 2,
       "medianGap": 3,
       "cadence": "~2x per week",
       "span": 15
@@ -557,7 +586,7 @@
         "id": "v_8JKG3rwQc",
         "title": "How GoDaddy scales security with OpenAI Daybreak",
         "published": "2026-12-04T22:31:42+00:00",
-        "views": 2663,
+        "views": 3282,
         "topic": "Models",
         "topicIsBeat": false,
         "bullets": null
@@ -566,9 +595,9 @@
         "id": "HyOg_PdrvGg",
         "title": "Getting started with dots",
         "published": "2026-12-04T18:00:05+00:00",
-        "views": 232173
+        "views": 294250
       },
-      "daysSince": 1,
+      "daysSince": 2,
       "medianGap": 0,
       "cadence": "Daily",
       "span": 15
@@ -582,18 +611,22 @@
         "id": "1M9YWUU-Bjo",
         "title": "AI Just Cracked Encryption. Don't Panic. (we're panicking)",
         "published": "2026-12-04T14:45:08+00:00",
-        "views": 11488,
+        "views": 12530,
         "topic": "Models",
         "topicIsBeat": true,
-        "bullets": null
+        "bullets": [
+          "Major tech firms and the NSA issued warnings that AI and quantum computing threaten current RSA encryption",
+          "Anthropic and OpenAI implemented a six-week training pause to address security and post-quantum defense risks",
+          "AI breakthroughs in solving mathematical problems suggest existing data locks and crypto are becoming vulnerable"
+        ]
       },
       "prev": {
         "id": "NfpqdDnK_kQ",
         "title": "OpenAI’s New Astra Is Messy But Gemini Neon Is... Good?",
         "published": "2026-11-20T14:45:02+00:00",
-        "views": 14699
+        "views": 14833
       },
-      "daysSince": 1,
+      "daysSince": 2,
       "medianGap": 3.2,
       "cadence": "~2x per week",
       "span": 15
@@ -607,7 +640,7 @@
         "id": "f2s7AwqAd3Y",
         "title": "Agentic RAG runs up a token bill on every question",
         "published": "2026-12-04T22:57:14+00:00",
-        "views": 1465,
+        "views": 1597,
         "topic": "Agents",
         "topicIsBeat": false,
         "bullets": [
@@ -620,39 +653,10 @@
         "id": "JyM5PgNwF2o",
         "title": "Best platform for production RAG across documents, tables, and images",
         "published": "2026-12-04T22:56:13+00:00",
-        "views": 9199
+        "views": 9813
       },
-      "daysSince": 1,
+      "daysSince": 2,
       "medianGap": 1.8,
-      "cadence": "Every 2-3 days",
-      "span": 15
-    },
-    {
-      "name": "Thinkverse AI",
-      "channelId": "UCOPF9JjEbqjGdD2cqSht1pw",
-      "avatar": "https://yt3.googleusercontent.com/CuRoZ_vLQjHh5aBM8F_x0s8DzDZ_NqJrurYOl4GEqVrOKReu7nr-kDzAPNhWeFsc2xNHgKdqoQ=s88-c-k-c0x00ffffff-no-rj",
-      "watched": 2,
-      "latest": {
-        "id": "KlN2_10Cjn8",
-        "title": "Claude Just Made Small YouTube Channels Unstoppable",
-        "published": "2026-12-04T12:19:55+00:00",
-        "views": 13600,
-        "topic": "Claude",
-        "topicIsBeat": false,
-        "bullets": [
-          "Small channels use AI tools to reach millions of views by targeting specific audience insecurities",
-          "VidIQ identifies viral content patterns for Claude to transform into high-retention video scripts",
-          "ChatGPT and VidSaga generate consistent animated characters to automate faceless video production"
-        ]
-      },
-      "prev": {
-        "id": "mfWgo7uMkyI",
-        "title": "7 Proven Ways To Make Money With Claude In 2027 (No Experience)",
-        "published": "2026-11-28T12:36:35+00:00",
-        "views": 7551
-      },
-      "daysSince": 1,
-      "medianGap": 2,
       "cadence": "Every 2-3 days",
       "span": 15
     },
@@ -665,7 +669,7 @@
         "id": "GSJzMTa8XbY",
         "title": "AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down",
         "published": "2026-12-04T14:00:27+00:00",
-        "views": 70807,
+        "views": 80486,
         "topic": "Claude",
         "topicIsBeat": false,
         "bullets": [
@@ -678,9 +682,9 @@
         "id": "oeNGgRFsbxY",
         "title": "Google Just Released The Ultimate Skill For Neon",
         "published": "2026-12-02T14:00:33+00:00",
-        "views": 87929
+        "views": 90571
       },
-      "daysSince": 1,
+      "daysSince": 2,
       "medianGap": 1.2,
       "cadence": "Daily",
       "span": 15
@@ -694,7 +698,7 @@
         "id": "gHULwPDLQrI",
         "title": "Generative UI with A2UI",
         "published": "2026-12-04T20:00:11+00:00",
-        "views": 16014,
+        "views": 18457,
         "topic": "Agents",
         "topicIsBeat": true,
         "bullets": null
@@ -703,9 +707,9 @@
         "id": "OMiXIBT6sJ0",
         "title": "Ground AI agents with Looker & Knowledge Catalog #Shorts",
         "published": "2026-12-04T00:00:26+00:00",
-        "views": 1847
+        "views": 2132
       },
-      "daysSince": 1,
+      "daysSince": 2,
       "medianGap": 0.2,
       "cadence": "Daily",
       "span": 15
@@ -719,7 +723,7 @@
         "id": "4VENuFzc91s",
         "title": "I Gave Claude Code a Second Brain (Free & Open Source 17k stars)",
         "published": "2026-12-03T21:39:58+00:00",
-        "views": 741,
+        "views": 890,
         "topic": "Claude",
         "topicIsBeat": false,
         "bullets": [
@@ -732,9 +736,9 @@
         "id": "NbJvORV8sJk",
         "title": "I let 4 Claude agents and 1 Gemini write my blog (free skill)",
         "published": "2026-12-03T00:32:50+00:00",
-        "views": 858
+        "views": 895
       },
-      "daysSince": 2,
+      "daysSince": 3,
       "medianGap": 1,
       "cadence": "Daily",
       "span": 15
@@ -748,18 +752,22 @@
         "id": "FrqioBTrN7A",
         "title": "I Made a Full Documentary Using ONLY Claude AI (No Editing!)",
         "published": "2026-12-03T11:30:36+00:00",
-        "views": 881,
+        "views": 939,
         "topic": "Claude",
         "topicIsBeat": false,
-        "bullets": null
+        "bullets": [
+          "Claude AI researches history, finds archival images, and animates maps using plain language commands",
+          "The process integrates Eleven Labs for voiceovers and custom coding scripts to automate video assembly",
+          "A sample film on the 1854 cholera outbreak demonstrates automated scene creation and source verification"
+        ]
       },
       "prev": {
         "id": "pn4T9AtbeFU",
         "title": "Gemini Notebook Can Now Build Interactive Webites (New Feature)!",
         "published": "2026-11-27T12:15:09+00:00",
-        "views": 22516
+        "views": 22676
       },
-      "daysSince": 2,
+      "daysSince": 3,
       "medianGap": 8,
       "cadence": "Weekly",
       "span": 15
@@ -773,7 +781,7 @@
         "id": "h4C6WfK3vhg",
         "title": "I Let Claude Run My Subscription Business (Cleeng MCP Server)",
         "published": "2026-11-30T22:03:28+00:00",
-        "views": 30550,
+        "views": 34893,
         "topic": "Claude",
         "topicIsBeat": false,
         "bullets": null
@@ -782,9 +790,9 @@
         "id": "FjPtjZfXpW4",
         "title": "ChatGPT Video Editing: Turn a Long Video into a Short with CapCut",
         "published": "2026-11-22T14:02:51+00:00",
-        "views": 86306
+        "views": 86327
       },
-      "daysSince": 5,
+      "daysSince": 6,
       "medianGap": 1.6,
       "cadence": "Every 2-3 days",
       "span": 15
@@ -798,7 +806,7 @@
         "id": "YWBabyKAeDk",
         "title": "Gemini AI's Multi-Modality: Video, Audio, Image & Text Inputs Explained",
         "published": "2026-10-16T19:02:36+00:00",
-        "views": 11062,
+        "views": 11111,
         "topic": "AI Coding",
         "topicIsBeat": false,
         "bullets": [
@@ -811,9 +819,9 @@
         "id": "8lbKuWwth2k",
         "title": "Fable 5.5: The Biggest Leap in AI Models Coming Soon",
         "published": "2026-10-16T17:03:24+00:00",
-        "views": 21350
+        "views": 21380
       },
-      "daysSince": 50,
+      "daysSince": 51,
       "medianGap": 0.1,
       "cadence": "Daily",
       "span": 15
@@ -827,7 +835,7 @@
         "id": "FiOTrxq9ckM",
         "title": "[Free on Github] My Jarvis AI Assistant",
         "published": "2026-08-20T15:00:02+00:00",
-        "views": 585609,
+        "views": 586834,
         "topic": "AI Business",
         "topicIsBeat": true,
         "bullets": [
@@ -840,9 +848,9 @@
         "id": "BeWeyhpzIBk",
         "title": "Making Money with AI",
         "published": "2026-08-19T06:00:45+00:00",
-        "views": 3720
+        "views": 3722
       },
-      "daysSince": 107,
+      "daysSince": 108,
       "medianGap": 0.9,
       "cadence": "Daily",
       "span": 15
